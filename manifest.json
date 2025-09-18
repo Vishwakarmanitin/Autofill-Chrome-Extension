@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Name & Email Filler",
+  "version": "1.0",
+  "description": "Click to autofill John and john@gmail.com",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "ChatGPT Image Sep 18, 2025, 01 40 38 PM.png"
+    }
+  },
+  "icons": {
+    "48": "ChatGPT Image Sep 18, 2025, 01 40 38 PM.png",
+    "128": "ChatGPT Image Sep 18, 2025, 01 40 38 PM.png"
+  }
+}
